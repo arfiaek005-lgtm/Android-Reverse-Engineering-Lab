@@ -1,0 +1,5 @@
+{
+  "name": "Android Reverse Engineering Lab",
+  "description": "Educational interactive lab for Android APK, DEX, ELF binary dissection, Dalvik Smali bytecode simulation, and reverse engineering challenges.",
+  "requestFramePermissions": []
+}
